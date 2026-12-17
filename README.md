@@ -85,7 +85,7 @@ ADMIN_PASSWORD=Admin@123
 
 ---
 
-## Links
+## Links 
 
 - **GitHub Repository:** `https://github.com/srikanthbolli/campuspulse-event-registration-mern.git`
 
