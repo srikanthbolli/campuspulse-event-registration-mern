@@ -1,0 +1,15 @@
+{
+  "name": "college-event-registration-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN Stack College Event Registration System converted from Core Java project",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test"
+  }
+}
