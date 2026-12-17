@@ -87,12 +87,8 @@ ADMIN_PASSWORD=Admin@123
 
 ## Screenshots & Links
 
-- **GitHub Repository:** `<your-public-github-repository-url>`
-- **Demo Video / Link:** `<your-demo-link>`
+- **GitHub Repository:** `https://github.com/srikanthbolli/campuspulse-event-registration-mern.git`
 
-> Add screenshots in `docs/screenshots/` (Events, Student Register/Dashboard, Admin Portal, Reports).
-
----
 
 ## AI Development Experience (Code0)
 
